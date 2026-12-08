@@ -26,6 +26,8 @@
 | `运行还原.bat` | 一键还原入口 |
 | `backup/restore_vip.ps1` | 注册表标记还原 |
 | `YuanqiVIP_使用与还原说明.md` | 完整使用与还原说明 |
+| `create_and_push_github.bat` | 一键新建 GitHub 公开仓库并推送（需本机装 gh CLI 并登录） |
+| `push_to_github.bat` | 推送到已有仓库（输入仓库 HTTPS 地址） |
 
 ## 使用
 
@@ -35,3 +37,9 @@
 3. 还原时双击 `运行还原.bat`。
 
 详细原理、参数与故障排查见 `YuanqiVIP_使用与还原说明.md`。
+
+## 发布到 GitHub
+
+本目录本身就是一个独立的 git 仓库（已完成首次提交）。在你**本机**（GitHub 网络正常、已安装并登录 GitHub CLI）双击 `create_and_push_github.bat`，输入仓库名（默认 `YuanqiVIP-Toolkit`），脚本会自动创建公开仓库并把本目录推送上去。
+
+若本机没装 gh CLI：先在 github.com 网页手动新建一个空公开仓库，再运行 `push_to_github.bat` 输入该仓库 HTTPS 地址即可。
